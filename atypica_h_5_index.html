@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Atypica 团队 — 零资源启动到 3万+ 足迹</title>
+  <style>
+    :root{
+      --bg:#0b1020; --card:#0f1724; --muted:#9aa3b2; --accent:#6ee7b7; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      --mobile-break:720px;
+      --font-sans: "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#041022 0%, #071026 60%, #071226 100%);font-family:var(--font-sans);color:#eef2f7}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:20px}
+
+    /* fullpage sections */
+    main{height:100vh;display:flex;flex-direction:column;overflow:hidden}
+    .sections{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch}
+    section{min-height:100vh;padding:40px 20px;box-sizing:border-box;display:flex;align-items:center;scroll-snap-align:start}
+
+    /* layout */
+    .card{width:100%;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:28px;backdrop-filter:blur(6px);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    h1,h2,h3{margin:0 0 12px 0}
+    h1{font-size:28px;letter-spacing:0.2px}
+    .lead{color:var(--muted);font-size:15px;line-height:1.7}
+
+    /* hero */
+    .hero-grid{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center}
+    .hero-left{padding-right:8px}
+    .poster{height:220px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#071826,#17233a);border:1px solid rgba(255,255,255,0.04)}
+    .bignum{font-size:44px;font-weight:700;color:var(--accent)}
+    .sub{color:var(--muted);font-size:13px;margin-top:6px}
+
+    /* content styles */
+    .flow-list{margin-top:14px}
+    .flow-item{margin:12px 0;padding:12px;border-radius:10px;background:var(--glass);display:flex;gap:12px}
+    .tag{width:6px;height:40px;background:linear-gradient(180deg,var(--accent),#3dd6b2);border-radius:6px}
+    .item-body{flex:1}
+
+    /* typing */
+    .typer{font-weight:600;color:#fff}
+
+    /* number counter */
+    .counter{font-size:34px;font-weight:700;color:var(--accent)}
+
+    /* footer small */
+    .foot{color:var(--muted);font-size:12px;margin-top:12px}
+
+    /* responsive */
+    @media (max-width:770px){
+      .hero-grid{grid-template-columns:1fr}
+      .poster{height:180px}
+      h1{font-size:20px}
+      .bignum{font-size:34px}
+      section{padding:28px 16px}
+    }
+
+    /* simple enter animations */
+    .fade-in{opacity:0;transform:translateY(8px);transition:all .7s cubic-bezier(.2,.9,.25,1)}
+    .inview{opacity:1;transform:none}
+
+    /* scroll indicator */
+    .scroll-indicator{position:fixed;right:18px;bottom:18px;background:rgba(0,0,0,0.35);padding:8px 12px;border-radius:999px;font-size:12px;color:var(--muted);backdrop-filter:blur(6px)}
+
+    /* small nav dots */
+    .dots{position:fixed;left:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+    .dot{width:10px;height:10px;border-radius:6px;background:rgba(255,255,255,0.08);cursor:pointer}
+    .dot.active{background:var(--accent);box-shadow:0 0 10px rgba(110,231,183,0.18)}
+
+  </style>
+</head>
+<body>
+  <main>
+    <div class="sections" id="sections">
+
+      <!-- Page 1: Hero / Poster -->
+      <section id="page-1">
+        <div class="wrap card hero-grid fade-in" data-fade>
+          <div class="hero-left">
+            <h1>零资源启动，到 <span class="counter" id="heroCounter">0</span> 足迹的增长范式</h1>
+            <p class="lead">当承载创新使命的 AI Agent 产品 Atypica 启航，我们面临双重实战考验：一个从零开始的创新产品 + 一支“兼职”突击队，需在 To B 与 To C 双领域开路。没有经验可循，唯一选择是躬身入局——在“内容发布 → 用户反馈 → 产品迭代”的实干闭环中披荆斩棘。特赞的价值观，是决策、协作与迭代的行动基因，是挑战中的灯塔与承诺。</p>
+            <div class="flow-list">
+              <div class="flow-item">
+                <div class="tag"></div>
+                <div class="item-body">
+                  <div style="font-weight:600">使命与困境</div>
+                  <div class="sub">从零到一、兼职团队、To B & To C 双领域。</div>
+                </div>
+              </div>
+            </div>
+            <div class="foot">滑动查看完整故事 • 支持触摸滑动与鼠标滚轮</div>
+          </div>
+
+          <div>
+            <div class="poster">
+              <!-- Inline SVG poster -->
+              <svg width="320" height="160" viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#0ff" stop-opacity="0.18"/>
+                    <stop offset="1" stop-color="#6ee7b7" stop-opacity="0.08"/>
+                  </linearGradient>
+                </defs>
+                <rect rx="12" width="320" height="160" fill="#071226"/>
+                <g transform="translate(18,18)">
+                  <text x="0" y="26" fill="#a8ffdf" font-size="14" font-weight="700">Atypica</text>
+                  <text x="0" y="54" fill="#ffffff" font-size="20" font-weight="700">从 0 到 3万+</text>
+                  <text x="0" y="84" fill="#9aa3b2" font-size="12">四个月 • 十余次迭代 • 全球用户</text>
+                  <g transform="translate(200,18)">
+                    <circle cx="42" cy="42" r="42" fill="url(#g1)"/>
+                    <text x="18" y="50" font-size="18" fill="#042226" font-weight="800">3万+</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div style="text-align:center;margin-top:10px;color:var(--muted);font-size:12px">海报位置（可替换为你们提供的主视觉图）</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 2: 方法论 -->
+      <section id="page-2">
+        <div class="wrap card fade-in" data-fade>
+          <h2 class="typer" data-typer>用行动化繁为简，在快速迭代中校准方向</h2>
+          <p class="lead">未知面前，实践就是破迷雾的利刃。我们摒弃冗长争论，奉行“先试了再说”。Atypica 从内容驱动起航，密集发布 PGC/UGC，快速吸引首批种子用户；每一次点击、评论、停留都成为理解需求的第一手情报——用户的声音立刻成为迭代指南。</p>
+
+          <div class="flow-list">
+            <div class="flow-item">
+              <div class="tag"></div>
+              <div class="item-body">
+                <div style="font-weight:600">快速迭代示例</div>
+                <div class="sub">四个月内完成十余次关键升级：首页重构、Persona 优化、上线“真人采访+AI提纲初稿”、多平台适配、报告视觉打磨。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 3: 团队文化 -->
+      <section id="page-3">
+        <div class="wrap card fade-in" data-fade>
+          <h2>一人成军，协作共赢</h2>
+          <p class="lead">在资源极度受限的初创期，团队以“像 CEO 一样思考，像匠人一样执行”为准则。业务运营成为 To B 销售先锋，市场不再只会定策略也亲自产出内容；角色壁垒被打破。支持这一切的是高度坦诚的沟通文化与事实导向的数据讨论。</p>
+
+          <div class="flow-list">
+            <div class="flow-item">
+              <div class="tag"></div>
+              <div class="item-body">
+                <div style="font-weight:600">文化关键词</div>
+                <div class="sub">先试、闭环负责、数据驱动、快速验证。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 4: 增长成果 -->
+      <section id="page-4">
+        <div class="wrap card fade-in" data-fade>
+          <h2>坚持客户成功为锚，驱动增长</h2>
+          <p class="lead">所有行动都锚定一个核心——客户价值的创造与验证。我们把每次迭代与内容创作都以“是否真正提升用户体验与价值”为唯一标尺。对每一个微小客户目标的专注，铸就了专业口碑。</p>
+
+          <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:18px">
+            <div style="flex:1;min-width:220px">
+              <div style="background:var(--glass);padding:14px;border-radius:10px">
+                <div style="font-size:13px;color:var(--muted)">用户数</div>
+                <div class="counter" id="countUsers">0</div>
+                <div class="sub">四个月，从 0 到 3万+</div>
+              </div>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <div style="background:var(--glass);padding:14px;border-radius:10px">
+                <div style="font-size:13px;color:var(--muted)">商业化</div>
+                <div style="font-weight:700">付费率超预期</div>
+                <div class="sub">PMF 已显现，路径明确</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 5: 人机共进化 -->
+      <section id="page-5">
+        <div class="wrap card fade-in" data-fade>
+          <h2>人机共进化，组织新雏形</h2>
+          <p class="lead">Atypica 的成果意义深远：成员能力边界被拓展，出现“一人即一 AI 增强团队”的雏形。大家熟练运用 AI 工具（生成、分析、自动化），成为真正的“超级个体”。在共同目标驱动下，人机深度协作已成为我们的常态。</p>
+
+          <div class="flow-list">
+            <div class="flow-item">
+              <div class="tag"></div>
+              <div class="item-body">
+                <div style="font-weight:600">对未来的启示</div>
+                <div class="sub">价值观激活个体，人机协作内化为本能，组织既灵活又可塑。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="dots" id="dots"></div>
+    <div class="scroll-indicator" id="scrollIndicator">向下滑动 • Scroll</div>
+  </main>
+
+  <script>
+    // small utilities
+    const qs = s => document.querySelector(s);
+    const qsa = s => document.querySelectorAll(s);
+
+    // build nav dots
+    const sections = Array.from(document.querySelectorAll('.sections > section'));
+    const dots = qs('#dots');
+    sections.forEach((sec,i)=>{
+      const el = document.createElement('div'); el.className='dot'+(i===0?' active':''); el.dataset.idx=i; dots.appendChild(el);
+      el.addEventListener('click',()=> sec.scrollIntoView({behavior:'smooth'}));
+    });
+
+    // intersection observer for reveal
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          e.target.classList.add('inview');
+        }
+      })
+    },{threshold:0.12});
+    document.querySelectorAll('[data-fade]').forEach(el=>io.observe(el));
+
+    // count up animation
+    function animateCount(el,from,to,duration=1600){
+      const start = performance.now();
+      const diff = to-from;
+      function tick(now){
+        const t = Math.min(1,(now-start)/duration);
+        const val = Math.floor(from + diff * easeOutCubic(t));
+        el.textContent = val.toLocaleString();
+        if(t<1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+    function easeOutCubic(t){return 1-Math.pow(1-t,3)}
+
+    // trigger counters when in view
+    const counterIO = new IntersectionObserver((entries,obs)=>{
+      entries.forEach(en=>{
+        if(en.isIntersecting){
+          const id = en.target.id;
+          if(id==='heroCounter') animateCount(en.target,0,30000,2000);
+          if(id==='countUsers') animateCount(en.target,0,30000,2000);
+          obs.unobserve(en.target);
+        }
+      })
+    },{threshold:0.4});
+    const heroCounter = document.getElementById('heroCounter');
+    const countUsers = document.getElementById('countUsers');
+    counterIO.observe(heroCounter);
+    counterIO.observe(countUsers);
+
+    // typing effect for elements with data-typer
+    function typerEffect(el, text, speed=30){
+      el.textContent='';
+      let i=0; function loop(){ if(i<=text.length){ el.textContent = text.slice(0,i); i++; setTimeout(loop,speed);} }
+      loop();
+    }
+    document.querySelectorAll('[data-typer]').forEach(node=>{
+      const text = node.textContent; node.textContent='';
+      // start when in view
+      const tIO = new IntersectionObserver((entries,obs)=>{
+        entries.forEach(e=>{ if(e.isIntersecting){ typerEffect(node,text,22); obs.unobserve(node); } });
+      },{threshold:0.2});
+      tIO.observe(node);
+    });
+
+    // update active dot by scroll
+    const dotNodes = Array.from(document.querySelectorAll('.dot'));
+    const pageIO = new IntersectionObserver((ents)=>{
+      ents.forEach(e=>{
+        if(e.isIntersecting){
+          const idx = sections.indexOf(e.target);
+          dotNodes.forEach(d=>d.classList.toggle('active', d.dataset.idx==idx));
+        }
+      })
+    },{threshold:0.5});
+    sections.forEach(s=>pageIO.observe(s));
+
+    // small UX: hide scroll hint after user scrolls
+    let hint = qs('#scrollIndicator');
+    let hintTimeout;
+    function hideHint(){ hint.style.display='none'; }
+    document.querySelector('.sections').addEventListener('scroll',()=>{ if(hint.style.display!=='none'){ clearTimeout(hintTimeout); hintTimeout=setTimeout(hideHint,1200); } });
+
+    // keyboard navigation
+    window.addEventListener('keydown',e=>{
+      if(e.key==='ArrowDown'||e.key==='PageDown'){
+        const idx = dotNodes.findIndex(d=>d.classList.contains('active'));
+        const next = Math.min(sections.length-1, idx+1); sections[next].scrollIntoView({behavior:'smooth'});
+      }
+      if(e.key==='ArrowUp'||e.key==='PageUp'){
+        const idx = dotNodes.findIndex(d=>d.classList.contains('active'));
+        const prev = Math.max(0, idx-1); sections[prev].scrollIntoView({behavior:'smooth'});
+      }
+    });
+
+    // ensure initial inview classes for first section
+    document.addEventListener('DOMContentLoaded',()=>{
+      document.querySelectorAll('[data-fade]').forEach((el,i)=>{ if(i===0) el.classList.add('inview'); });
+    });
+
+  </script>
+</body>
+</html>
